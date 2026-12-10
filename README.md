@@ -96,7 +96,8 @@ and attach `chatgpt/motif-skills-all.md` as a file. For one skill, attach
 
 Motif Platforms is an AI consultancy that works from strategy to implementation, and runs its own
 operations on agents built with these skills.
-[Book a 30-minute call](https://calendly.com/daljeet-saran?utm_source=github&utm_medium=repo&utm_campaign=motif-skills)
+See [the two ways to start](https://www.motifplatforms.com/agents?utm_source=github&utm_medium=repo&utm_campaign=motif-skills),
+[book a 30-minute call](https://calendly.com/daljeet-saran?utm_source=github&utm_medium=repo&utm_campaign=motif-skills)
 or see [client impact](https://www.motifplatforms.com/clientimpact?utm_source=github&utm_medium=repo&utm_campaign=motif-skills).
 
 ## License
