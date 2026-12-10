@@ -1,0 +1,28 @@
+name: check
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  repo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: No client, personal or internal names
+        run: python3 -I tools/check_terms.py .
+      - name: ChatGPT versions match the skills
+        run: python3 -I tools/build_chatgpt.py . --check
+      - name: Scripts compile
+        run: python3 -m py_compile skills/*/scripts/*.py
+      - name: AI-writing scanner runs
+        run: |
+          echo "This is a test, and it works." > /tmp/sample.txt
+          python3 -I skills/motif-ai-hygiene/scripts/motif_ai_scan.py /tmp/sample.txt

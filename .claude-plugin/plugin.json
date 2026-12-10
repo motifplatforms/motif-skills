@@ -1,0 +1,12 @@
+{
+  "name": "motif-skills",
+  "version": "2026.12.09",
+  "description": "Motif Platforms' consulting skills: writing standard and AI-writing cleanup, deliverable QA and an independent grader, analysis methods (due diligence, valuation, financial modeling, unit economics, capital, GTM, market research, competitors, strategy), learnings capture and a daily trend radar.",
+  "author": {
+    "name": "Motif Platforms"
+  },
+  "homepage": "https://www.motifplatforms.com/?utm_source=github&utm_medium=repo&utm_campaign=motif-skills",
+  "repository": "https://github.com/motifplatforms/motif-skills",
+  "license": "MIT",
+  "keywords": ["consulting", "due-diligence", "valuation", "financial-modeling", "strategy", "writing", "evals", "qa"]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "motif-skills",
+  "owner": {
+    "name": "Motif Platforms"
+  },
+  "metadata": {
+    "description": "Motif Platforms' consulting skills for Claude: writing standard and AI-writing cleanup, deliverable QA and grading, analysis methods, and ops routines."
+  },
+  "plugins": [
+    {
+      "name": "motif-skills",
+      "source": "./",
+      "description": "19 consulting skills: writing, QA and grading, due diligence, valuation, financial modeling, unit economics, GTM, market research, strategy, learnings and a daily trend radar."
+    }
+  ]
+}
